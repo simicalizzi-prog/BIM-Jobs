@@ -77,16 +77,19 @@
 <!-- DIALOG CV -->
 <dialog id="dlgCv">
   <h2>Curriculum</h2>
-  <p class="note">Il CV resta solo su questo dispositivo (memoria del browser). Formati: PDF, DOCX, TXT.</p>
-  <input id="cvFile" type="file" accept=".pdf,.docx,.txt">
   <div id="cvInfo"></div>
+  <input id="cvFile" type="file" accept=".pdf,.docx,.txt" hidden>
+  <p><button id="cvPick">Carica CV</button></p>
+  <p class="note">Il CV resta salvato su questo dispositivo, anche chiudendo l'app. Formati: PDF, DOCX, TXT.</p>
   <h3>Competenze rilevate</h3>
   <div id="cvSkills" class="chips"></div>
-  <h3>Chiave per le notifiche</h3>
-  <p class="note">Da copiare nel secret GitHub <b>CV_KEYWORDS</b> (vedi README).</p>
-  <textarea id="cvKeys" readonly rows="2"></textarea>
+  <div id="cvKeyBox" class="hidden">
+    <h3>Competenze per le notifiche</h3>
+    <p class="note">Da incollare nel secret GitHub <b>CV_KEYWORDS</b>: le notifiche usano questo elenco.</p>
+    <textarea id="cvKeys" readonly rows="2"></textarea>
+    <p><button id="cvCopy">Copia competenze per le notifiche</button></p>
+  </div>
   <div class="dlg-actions">
-    <button id="cvCopy">Copia chiave</button>
     <button id="cvDel">Elimina CV</button>
     <button data-close>Chiudi</button>
   </div>

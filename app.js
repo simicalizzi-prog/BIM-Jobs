@@ -95,9 +95,37 @@ async function readCv(file) {
       }
       out += line + "\n";
     }
+    if (garbled(out) || /[?&]ocr=1/.test(location.search)) out = await ocrPdf(pdf);
     return out;
   }
   throw new Error("Formato non supportato");
+}
+// Testo illeggibile: PDF con font senza mappatura Unicode (Canva, InDesign…) → poche lettere, molti simboli
+function garbled(t) {
+  const s = t.replace(/\s/g, "");
+  if (s.length < 40) return true;
+  return (s.match(/\p{L}/gu) || []).length / s.length < 0.6;
+}
+function loadScript(src) {
+  return new Promise((ok, ko) => { const e = document.createElement("script"); e.src = src; e.onload = ok; e.onerror = () => ko(new Error("Impossibile caricare " + src)); document.head.appendChild(e); });
+}
+async function ocrPdf(pdf) {
+  const info = t => { $("#cvInfo").innerHTML = `<p class="note">${esc(t)}</p>`; };
+  info("Testo del PDF illeggibile: avvio lettura OCR (circa 10-20 s)…");
+  if (!window.Tesseract) await loadScript("https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js");
+  const worker = await Tesseract.createWorker("eng");
+  let out = "";
+  try {
+    const n = Math.min(pdf.numPages, 4);
+    for (let i = 1; i <= n; i++) {
+      info(`Lettura OCR pagina ${i} di ${n}…`);
+      const page = await pdf.getPage(i), vp = page.getViewport({ scale: 2 });
+      const cv = document.createElement("canvas"); cv.width = vp.width; cv.height = vp.height;
+      await page.render({ canvasContext: cv.getContext("2d"), viewport: vp }).promise;
+      out += (await worker.recognize(cv)).data.text + "\n";
+    }
+  } finally { await worker.terminate(); }
+  return out;
 }
 function loadCv() {
   const cv = ls.get(LS.cv);
@@ -107,9 +135,14 @@ function loadCv() {
 function renderCvDialog() {
   const cv = ls.get(LS.cv);
   $("#cvInfo").innerHTML = cv
-    ? `<p>${esc(cv.name)} · caricato il ${new Date(cv.date).toLocaleDateString("it-IT")} · ${cv.text.length.toLocaleString("it-IT")} caratteri</p><p class="note">Anteprima testo letto: «${esc(cv.text.slice(0, 220))}…»</p>`
-    : `<p class="note">Nessun CV caricato.</p>`;
+    ? `<p><b>CV salvato:</b> ${esc(cv.name)} · ${new Date(cv.date).toLocaleDateString("it-IT")} · ${cv.text.length.toLocaleString("it-IT")} caratteri</p>` +
+      (CVSET.size ? "" : `<p class="err">Nessuna competenza riconosciuta. Controlla l'anteprima: se è illeggibile, carica il CV in DOCX o in un PDF esportato da Word.</p>`) +
+      `<p class="note">Anteprima testo letto: «${esc(cv.text.slice(0, 220))}…»</p>`
+    : `<p><b>Nessun CV salvato.</b></p>`;
+  $("#cvPick").textContent = cv ? "Sostituisci CV" : "Carica CV";
+  $("#cvDel").classList.toggle("hidden", !cv);
   $("#cvSkills").innerHTML = [...CVSET].map(k => `<span class="chip">${esc(k)}</span>`).join("") || `<span class="note">—</span>`;
+  $("#cvKeyBox").classList.toggle("hidden", !(CFG.VAPID_PUBLIC_KEY && CVSET.size));
   $("#cvKeys").value = [...CVSET].join(",");
 }
 
@@ -230,7 +263,8 @@ function setTab(t) {
 function banner() {
   const msgs = [];
   if (DATA.demo) msgs.push("Dati dimostrativi: le offerte reali arrivano dopo la prima esecuzione del job GitHub (README, passo 3).");
-  if (!CVSET.size) msgs.push("Carica il CV per calcolare la percentuale di match.");
+  if (!ls.get(LS.cv)) msgs.push("Carica il CV per calcolare la percentuale di match.");
+  else if (!CVSET.size) msgs.push("CV salvato, ma nessuna competenza riconosciuta: apri CV per i dettagli.");
   const seen = new Set(ls.get(LS.seen) || []);
   const fresh = DATA.jobs.filter(j => !seen.has(j.id));
   if (seen.size && fresh.length) msgs.push(`${fresh.length} nuove offerte dall'ultimo accesso.`);
@@ -295,8 +329,9 @@ function bind() {
   $("#pushCopy").onclick = () => navigator.clipboard.writeText($("#pushSub").value);
   $("#cvCopy").onclick = () => navigator.clipboard.writeText($("#cvKeys").value);
   $("#cvDel").onclick = () => { ls.del(LS.cv); loadCv(); renderCvDialog(); computeJobs(); banner(); renderList(); };
+  $("#cvPick").onclick = () => $("#cvFile").click();
   $("#cvFile").onchange = async e => {
-    const f = e.target.files[0]; if (!f) return;
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
     $("#cvInfo").innerHTML = `<p class="note">Lettura in corso…</p>`;
     try {
       const text = (await readCv(f)).replace(/\s+/g, " ").trim();
