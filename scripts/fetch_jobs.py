@@ -56,7 +56,7 @@ def eligible(loc):
     loc = loc or ""
     if not loc.strip() or OK_LOC.search(loc) or IT_LOC.search(loc) or EU_LOC.search(loc):
         return True
-    return not BAD_LOC.search(loc)
+    return False                                   # solo offerte aperte a Italia/Europa/mondo
 
 def region(loc, country=None):
     if country == "IT" or IT_LOC.search(loc or ""):
