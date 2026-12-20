@@ -83,7 +83,17 @@ async function readCv(file) {
     let out = "";
     for (let i = 1; i <= pdf.numPages; i++) {
       const c = await (await pdf.getPage(i)).getTextContent();
-      out += c.items.map(it => it.str).join(" ") + "\n";
+      // ricompone le parole dalla posizione dei caratteri (PDF da Canva/InDesign salvano spesso una lettera per volta)
+      let line = "", lastY = null, lastEnd = null;
+      for (const it of c.items) {
+        if (!it.str) { if (it.hasEOL) { out += line + "\n"; line = ""; lastY = lastEnd = null; } continue; }
+        const x = it.transform[4], y = it.transform[5], h = Math.abs(it.transform[3]) || it.height || 10;
+        if (lastY !== null && Math.abs(y - lastY) > h * 0.5) { out += line + "\n"; line = ""; }
+        else if (lastEnd !== null && x - lastEnd > h * 0.2) line += " ";
+        line += it.str; lastY = y; lastEnd = x + (it.width || 0);
+        if (it.hasEOL) { out += line + "\n"; line = ""; lastY = lastEnd = null; }
+      }
+      out += line + "\n";
     }
     return out;
   }
@@ -97,7 +107,7 @@ function loadCv() {
 function renderCvDialog() {
   const cv = ls.get(LS.cv);
   $("#cvInfo").innerHTML = cv
-    ? `<p>${esc(cv.name)} · caricato il ${new Date(cv.date).toLocaleDateString("it-IT")} · ${cv.text.length.toLocaleString("it-IT")} caratteri</p>`
+    ? `<p>${esc(cv.name)} · caricato il ${new Date(cv.date).toLocaleDateString("it-IT")} · ${cv.text.length.toLocaleString("it-IT")} caratteri</p><p class="note">Anteprima testo letto: «${esc(cv.text.slice(0, 220))}…»</p>`
     : `<p class="note">Nessun CV caricato.</p>`;
   $("#cvSkills").innerHTML = [...CVSET].map(k => `<span class="chip">${esc(k)}</span>`).join("") || `<span class="note">—</span>`;
   $("#cvKeys").value = [...CVSET].join(",");
