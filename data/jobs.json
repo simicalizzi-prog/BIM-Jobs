@@ -1,44 +1,47 @@
 {
- "updated": "2026-12-20T14:22:10.595169+00:00",
+ "updated": "2026-12-20T14:31:14.427159+00:00",
  "jobs": [
   {
    "id": "adzuna:6012214686",
    "source": "adzuna",
    "title": "Asystent / Asystentka projektanta instalacji elektrycznych (Revit)",
    "company": "GLOBAL 17 POLAND sp. z o.o.",
-   "url": "https://www.adzuna.pl/land/ad/6012214686?se=btUduoD88RGqv9SNP2lQWQ&utm_medium=api&utm_source=f438f257&v=4DC4FA2A02FF0385C690B047D59A7CFE491C6318",
+   "url": "https://www.adzuna.pl/land/ad/6012214686?se=KJxc_oH88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=4DC4FA2A02FF0385C690B047D59A7CFE491C6318",
    "location": "Tarnów, małopolskie",
    "description": "Asystent / Asystentka projektanta instalacji elektrycznych (Revit) Miejsce pracy: Tarnów Twój zakres obowiązków Projektowanie instalacji oraz urządzeń elektrycznych w 3D (BIM Building Information Modeling); Przygotowanie rysunków technicznych z branży elektrycznej. Nasze wymagania Wykształcenie wyższe techniczne na wydziale Elektrycznym; Doświadczenie w pracy z programem Revit; Umiejętność czytania i rozumienia rysunków technicznych; Bardzo dobra organizacja pracy, duża samodzielność w rozwiązy…",
    "published": "2026-12-20T11:37:58+00:00",
    "lat": 49.99709,
    "lon": 20.97342,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:6012200602",
    "source": "adzuna",
    "title": "BIM Modelleur - Revit",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6012200602?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=27FB1E8767E0168CBB019C9E379CC6E1728ABC95",
+   "url": "https://www.adzuna.nl/land/ad/6012200602?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=27FB1E8767E0168CBB019C9E379CC6E1728ABC95",
    "location": "Nederland",
    "description": "pOver de functie /ppAls BIM Modelleur werk je bouwkundige ontwerpen uit tot nauwkeurige en technisch bruikbare modellen. Je vertaalt schetsontwerpen naar gedetailleerde uitwerkingen in Revit en bewaakt daarbij zowel de architectonische kwaliteit als de uitvoerbaarheid. De functie past binnen het bouwkundig ontwerp en BIM: je maakt informatie uit verschillende ontwerpstadia inzichtelijk en helpt ideeën om te zetten in een samenhangend model. Je werkt aan uiteenlopende gebouwen, waaronder project…",
    "published": "2026-12-20T11:29:33+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6012200459",
    "source": "adzuna",
    "title": "BIM Modelleur Brandveiligheid",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6012200459?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=36999C8649B1CD16DEB522C82EA4C088361796B1",
+   "url": "https://www.adzuna.nl/land/ad/6012200459?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=36999C8649B1CD16DEB522C82EA4C088361796B1",
    "location": "Nederland",
    "description": "pBedrijfsomschrijving: /ppLocatie: Schiphol. /ppDeze organisatie opereert binnen de bouw- en installatietechniek en levert technische en digitale oplossingen voor complexe infrastructurele projecten en installatiewerkzaamheden. De organisatie ondersteunt projecten in en rond Schiphol met focus op brandveiligheid, coördinatie en uitvoering binnen strikte procedurele kaders. De teams engineeren en coördineren datarijke BIM-modellen die nodig zijn voor uitvoering, keuring en beheer. /ppDe aanpak i…",
    "published": "2026-12-20T11:29:32+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6012125314",
@@ -51,7 +54,8 @@
    "published": "2026-12-20T09:48:16+00:00",
    "lat": 51.1638175,
    "lon": 10.4478313,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6012116732",
@@ -64,7 +68,8 @@
    "published": "2026-12-20T09:46:36+00:00",
    "lat": 51.1638175,
    "lon": 10.4478313,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6011967308",
@@ -77,7 +82,8 @@
    "published": "2026-12-20T07:28:40+00:00",
    "lat": 53.41839,
    "lon": 9.96435,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6011844302",
@@ -90,7 +96,8 @@
    "published": "2026-12-20T05:19:27+00:00",
    "lat": 51.72566,
    "lon": 14.34273,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6011824787",
@@ -103,98 +110,106 @@
    "published": "2026-12-20T04:07:54+00:00",
    "lat": 52.1357,
    "lon": -0.468044,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6011700730",
    "source": "adzuna",
    "title": "Modelleur W - €3.050 - €4.550 Per Maand",
    "company": "Kracht Recruitment",
-   "url": "https://www.adzuna.nl/land/ad/6011700730?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=88A11A033936802B1F868AC7EF28B2CE9F6CADA5",
+   "url": "https://www.adzuna.nl/land/ad/6011700730?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=88A11A033936802B1F868AC7EF28B2CE9F6CADA5",
    "location": "Nederland",
    "description": "p Help ons duurzame gebouwen te realiseren met jouw technische kennis en 3D-modelleringsvaardigheden. Solliciteer nu!br / Als Modelleur W speel je een cruciale rol binnen ons ontwerpteam. Je bent verantwoordelijk voor het maken van gedetailleerde 3D-modellen van werktuigbouwkundige installaties zoals verwarming, koeling, luchtbehandeling en sanitaire voorzieningen. Je werkt nauw samen met projectleiders, engineers en andere disciplines om complexe installatietechnische vraagstukken op te lossen…",
    "published": "2026-12-20T00:45:16+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6011656935",
    "source": "adzuna",
    "title": "Junior BIM Modelleur",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6011656935?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=D68D7E09F1586BEB2384387F68B34D1DCAE78D84",
+   "url": "https://www.adzuna.nl/land/ad/6011656935?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=D68D7E09F1586BEB2384387F68B34D1DCAE78D84",
    "location": "Nederland",
    "description": "h2Over de functie /h2pAls Junior BIM Modelleur werk je aan het digitaal herontwerpen van bestaande middenspanningsstations. Je vertaalt 3D-scans en pointclouds naar een betrouwbaar digitaal 3D-model en helpt zo ontwerp en uitvoering goed op elkaar aan te laten sluiten. Vanuit dat model werk je mee aan geautomatiseerde ontwerpen en maak je technische documentatie, zoals 2D-ombouwtekeningen en materiaallijsten. Daarbij controleer je of modellen en documenten voldoen aan de relevante voorschriften…",
    "published": "2026-12-19T23:56:35+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6011656825",
    "source": "adzuna",
    "title": "BIM Modelleur Elektrotechniek",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6011656825?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=035E06CC9179826BFC594297AAAFD4C1C4C3BE97",
+   "url": "https://www.adzuna.nl/land/ad/6011656825?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=035E06CC9179826BFC594297AAAFD4C1C4C3BE97",
    "location": "Nederland",
    "description": "h2bBedrijfsomschrijving: /b /h2pLocatie: Roelofarendsveen.brDeze organisatie opereert binnen de installatietechniek en realiseert elektrotechnische projecten voor de utiliteitsbouw in de regio Roelofarendsveen. Het team ondersteunt zowel ontwerp- als uitvoeringstaken en coördineert werkzaamheden tussen disciplines om projecten binnen planning en kwaliteitsnormen op te leveren. In Roelofarendsveen werken medewerkers nauw samen met opdrachtgevers, adviseurs en uitvoerende partijen om installaties…",
    "published": "2026-12-19T23:56:33+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6011640828",
    "source": "adzuna",
    "title": "Specjalista ds. Technologii BIM I Autodesk Revit (k/m)",
    "company": "GRUPA KAN",
-   "url": "https://www.adzuna.pl/land/ad/6011640828?se=btUduoD88RGqv9SNP2lQWQ&utm_medium=api&utm_source=f438f257&v=CA8D253CE6EEB145762F92F427E9F776224FF7FF",
+   "url": "https://www.adzuna.pl/land/ad/6011640828?se=KJxc_oH88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=CA8D253CE6EEB145762F92F427E9F776224FF7FF",
    "location": "Białystok, podlaskie",
    "description": "Specjalista ds. Technologii BIM I Autodesk Revit (k/m) Miejsce pracy: Białystok Twój zakres obowiązków Prowadzenie szkoleń, warsztatów i webinarów z Autodesk Revit oraz technologii BIM dla klientów i pracowników Grupy KAN. Tworzenie, rozwijanie i aktualizowanie parametrycznych rodzin Revit (RFA) oraz bibliotek produktowych KAN-therm. Weryfikacja poprawności i jakości modeli BIM, ich parametrów oraz funkcjonalności w środowisku Revit. Wsparcie techniczne projektantów w zakresie obsługi Autodesk …",
    "published": "2026-12-19T23:37:10+00:00",
    "lat": 53.13249,
    "lon": 23.16884,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:6011625997",
    "source": "adzuna",
    "title": "BIM Modelleur Utiliteitsbouw",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6011625997?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=3F3FAC339359F2784A1E914FFD82CF1CA293CFBF",
+   "url": "https://www.adzuna.nl/land/ad/6011625997?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=3F3FAC339359F2784A1E914FFD82CF1CA293CFBF",
    "location": "Nederland",
    "description": "pstrongOver de functie /strong /ppAls BIM Modelleur Utiliteitsbouw werk je bouwkundige ontwerpen uit tot nauwkeurige 3D-modellen en tekeningen in Revit. Je richt je vooral op de technische ontwerp- en uitvoeringsfase van utiliteitsprojecten, zoals zorgcomplexen, distributiecentra en kantoor- en bedrijfspanden. Daarbij zorg je dat modellen duidelijk, uitvoerbaar en goed afgestemd zijn, zodat collega’s tijdens de uitvoering met betrouwbare informatie aan de slag kunnen. Je werkt zelfstandig aan m…",
    "published": "2026-12-19T23:28:14+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6011398085",
    "source": "adzuna",
    "title": "Revit MEP Co-Ordinator",
    "company": "Tailored Talent Ltd",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011398085?se=9Gp8roD88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=C0114CB6BA98A2914082AC359AE08138C4574002",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011398085?se=1Nx67oH88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=C0114CB6BA98A2914082AC359AE08138C4574002",
    "location": "Longbridge, Warwick",
    "description": "Revit MEP Co-ordinator Permanent Location – Fully Remote Salary – Per Annum Negotiable depending on experience A fantastic opportunity has arisen for one of the UK's successful gold value-added resellers of Autodesk software & one of the UK’s leading digital transformation partners within the built environment. As a recognised and trusted provider of advanced digital solutions, industry software, IT infrastructure, consultancy, and data-driven services, this organisation supports major Architec…",
    "published": "2026-12-19T16:38:54+00:00",
    "lat": 52.264588,
    "lon": -1.577032,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6011398086",
    "source": "adzuna",
    "title": "Revit MEP Coordinator",
    "company": "Tailored Talent Ltd",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011398086?se=9Gp8roD88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=830E33005CFDE4F4FC4C9751402F0AE5CC914ADD",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011398086?se=1Nx67oH88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=830E33005CFDE4F4FC4C9751402F0AE5CC914ADD",
    "location": "Humberstone, Leicester",
    "description": "Revit MEP Coordinator Permanent Location – Leicester - HYBRID 3 Days working from Home Salary – Negotiable depending on experience A fantastic opportunity has arisen for one of my clients who are an independently owned mechanical, electrical and environmental design consultancy with a proven reputation in the design based services expertise to a wide range of clients across all sectors such as commercial, education healthcare, heritage, hotel & leisure, residential & retail / hospitality in the…",
    "published": "2026-12-19T16:38:54+00:00",
    "lat": 52.646284,
    "lon": -1.080665,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6011211721",
@@ -207,20 +222,22 @@
    "published": "2026-12-19T14:20:45+00:00",
    "lat": 49.57404,
    "lon": 10.98517,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6011106707",
    "source": "adzuna",
    "title": "Corporate BIM Specialist",
    "company": "Webuild Group",
-   "url": "https://www.adzuna.it/land/ad/6011106707?se=AGUzq4D88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=1178CAB064B33BF2B50B21A8403B9CDAEB87415F",
+   "url": "https://www.adzuna.it/land/ad/6011106707?se=yvAG6oH88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=1178CAB064B33BF2B50B21A8403B9CDAEB87415F",
    "location": "Milano, Provincia di Milano",
    "description": "Webuild è un player globale delle costruzioni specializzato nella realizzazione di grandi opere e infrastrutture complesse per la mobilità sostenibile, l’energia idroelettrica, l’acqua, i green buildings, il tunneling. Espressione di 120 anni di esperienza ingegneristica applicata in 50 paesi dei cinque continenti, grazie al talento di 91.000 persone di oltre 120 nazionalità, e con un portafoglio ordini totale di €65 miliardi (Risultati economico finanziari consolidati al 30 giugno 2024), Webui…",
    "published": "2026-12-19T13:07:17+00:00",
    "lat": 45.471322,
    "lon": 9.187087,
-   "region": "IT"
+   "region": "IT",
+   "country": "IT"
   },
   {
    "id": "adzuna:6011003016",
@@ -233,7 +250,8 @@
    "published": "2026-12-19T11:25:14+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6010999079",
@@ -246,7 +264,8 @@
    "published": "2026-12-19T10:21:25+00:00",
    "lat": 52.607799,
    "lon": 1.292493,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6010473978",
@@ -259,7 +278,8 @@
    "published": "2026-12-19T03:25:02+00:00",
    "lat": 51.43235,
    "lon": 5.39863,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010436672",
@@ -272,72 +292,78 @@
    "published": "2026-12-19T02:31:48+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6010343274",
    "source": "adzuna",
    "title": "BIM-coördinator in Roden",
    "company": "Jobster",
-   "url": "https://www.adzuna.nl/land/ad/6010343274?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=125F0EA2E9C2BDE35752EA9CE8CDE475C8AD5063",
+   "url": "https://www.adzuna.nl/land/ad/6010343274?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=125F0EA2E9C2BDE35752EA9CE8CDE475C8AD5063",
    "location": "Nederland",
    "description": "Bewaak en coördineer het integrale BIM-model van tenderfase tot uitvoering in Roden. Uitzicht op een vaste baan, 40 uur per week en € 3.929–€ 4.914 bruto per maand. De functie Als BIM-coördinator verbind je techniek, processen en mensen. Vanaf de tenderfase tot en met de uitvoering bewaak je de kwaliteit van het integrale BIM-model en zorg je dat disciplines effectief samenwerken in één digitale projectomgeving. Je werkt in Roden (Drenthe) in een multidisciplinair team van engineers en modelleu…",
    "published": "2026-12-19T01:02:02+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010277570",
    "source": "adzuna",
    "title": "BIM-coördinator in Roden",
    "company": "Axtreno",
-   "url": "https://www.adzuna.nl/land/ad/6010277570?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=95D2CCA9B890133EAAC3CCCE5E381C0882D0B805",
+   "url": "https://www.adzuna.nl/land/ad/6010277570?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=95D2CCA9B890133EAAC3CCCE5E381C0882D0B805",
    "location": "Nederland",
    "description": "pBewaak en coördineer het integrale BIM-model van tenderfase tot uitvoering in Roden. Uitzicht op een vaste baan, 40 uur per week en € 3.929–€ 4.914 bruto per maand. /ph3De functie /h3pAls BIM-coördinator verbind je techniek, processen en mensen. Vanaf de tenderfase tot en met de uitvoering bewaak je de kwaliteit van het integrale BIM-model en zorg je dat disciplines effectief samenwerken in één digitale projectomgeving. Je werkt in Roden (Drenthe) in een multidisciplinair team van engineers en…",
    "published": "2026-12-18T23:57:39+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010244694",
    "source": "adzuna",
    "title": "Bim Modelleur Utiliteitsbouw. - €3.500 - €5.000 Per Maand",
    "company": "Kracht Recruitment",
-   "url": "https://www.adzuna.nl/land/ad/6010244694?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=A80F04C5709A44486119E73C34CEE13CF94CFCD7",
+   "url": "https://www.adzuna.nl/land/ad/6010244694?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=A80F04C5709A44486119E73C34CEE13CF94CFCD7",
    "location": "Nederland",
    "description": "Ben jij klaar om als BIM Modelleur W je carrière te laten floreren? Solliciteer nu! Als BIM Modelleur W ga je aan de slag binnen inspirerende projecten, bij een organisatie die duurzaamheid en innovatie hoog in het vaandel heeft. Je werkt aan het ontwerpen en modelleren van werktuigkundige installaties in BIM en werkt nauw samen met engineers en projectleiders. Je creativiteit en aandacht voor detail dragen bij aan het succes van de projecten. Het opstellen en onderhouden van BIM-modellen voor …",
    "published": "2026-12-18T23:38:43+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010244208",
    "source": "adzuna",
    "title": "Bim Modelleur Bouw .",
    "company": "Utiliteit Banen",
-   "url": "https://www.adzuna.nl/land/ad/6010244208?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=E33BA233322AED6F972B1CF32A1184760F5A239B",
+   "url": "https://www.adzuna.nl/land/ad/6010244208?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=E33BA233322AED6F972B1CF32A1184760F5A239B",
    "location": "Nederland",
    "description": "Bedrijfsomschrijving: Locatie: Schiphol. Deze organisatie opereert binnen de bouw- en installatietechniek en levert technische en digitale oplossingen voor complexe infrastructurele projecten en installatiewerkzaamheden. De organisatie ondersteunt projecten in en rond Schiphol met focus op brandveiligheid, co rdinatie en uitvoering binnen strikte procedurele kaders. De teams engineeren en co rdineren datarijke BIM-modellen die nodig zijn voor uitvoering, keuring en beheer. Er is aandacht voor p…",
    "published": "2026-12-18T23:38:33+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010225932",
    "source": "adzuna",
    "title": "BIM-modelleur elektrotechnische installaties – Roden",
    "company": "Axtreno",
-   "url": "https://www.adzuna.nl/land/ad/6010225932?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=F0D190A6F0F1E21D870B120F7762BDC862B00946",
+   "url": "https://www.adzuna.nl/land/ad/6010225932?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=F0D190A6F0F1E21D870B120F7762BDC862B00946",
    "location": "Nederland",
    "description": "pModelleer elektrotechnische gebouwinstallaties voor projecten in de utiliteit en lichte industrie. Fulltime in Roden: 40 uur per week, uitzicht op een vaste baan en € 3.929–€ 4.914 bruto per maand. /ph3De functie /h3pAls BIM-modelleur elektrotechniek werk je samen met engineers aan het ontwerpen en uitwerken van gebouwgebonden elektrische installaties voor utiliteitsgebouwen en de lichte industrie. Je standplaats is Roden, Drenthe. Je maakt praktische 3D-modellen en tekeningen die de basis vor…",
    "published": "2026-12-18T23:35:12+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6010114868",
@@ -350,7 +376,8 @@
    "published": "2026-12-18T20:55:28+00:00",
    "lat": 49.49109,
    "lon": 11.0615,
-   "region": "EU"
+   "region": "EU",
+   "country": "DE"
   },
   {
    "id": "adzuna:6010122442",
@@ -363,7 +390,8 @@
    "published": "2026-12-18T19:56:57+00:00",
    "lat": 52.1357,
    "lon": -0.468044,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6009999511",
@@ -376,7 +404,8 @@
    "published": "2026-12-18T18:25:20+00:00",
    "lat": 41.380002,
    "lon": 2.168131,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6009959811",
@@ -389,7 +418,8 @@
    "published": "2026-12-18T17:50:35+00:00",
    "lat": 52.09494,
    "lon": 4.32568,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6009758391",
@@ -402,7 +432,8 @@
    "published": "2026-12-18T14:30:34+00:00",
    "lat": 48.863839,
    "lon": 2.344631,
-   "region": "EU"
+   "region": "EU",
+   "country": "FR"
   },
   {
    "id": "adzuna:6009636888",
@@ -415,7 +446,8 @@
    "published": "2026-12-18T13:28:17+00:00",
    "lat": 40.4167,
    "lon": 3.70325,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6009629957",
@@ -428,20 +460,22 @@
    "published": "2026-12-18T13:19:28+00:00",
    "lat": 40.4167,
    "lon": 3.70325,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6009588368",
    "source": "adzuna",
    "title": "BIM-Modeller/Bautechniker Senior (w/m/d)",
    "company": "Geoconsult ZT GmbH",
-   "url": "https://www.adzuna.at/land/ad/6009588368?se=FKeMtYD88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=160BF1672C8E6BBAD97FBC23EC1EA86DBE1A893F",
+   "url": "https://www.adzuna.at/land/ad/6009588368?se=UGva94H88RGqv9SNP2lQWQ&utm_medium=api&utm_source=f438f257&v=160BF1672C8E6BBAD97FBC23EC1EA86DBE1A893F",
    "location": "Österreich",
    "description": "Wir planen, beraten und realisieren komplexe Infrastrukturprojekte weltweit. Ob Straßen, Tunnel, Kraftwerke, Lagerstätten oder Hochbau – unsere Leistungen umfassen bei jedem Projekt die gesamte Wertschöpfungskette von der Planung über den Betrieb bis hin zu Sanierungen oder dem Rückbau. Und das seit 1973. Unabhängig, global, zukunftsweisend und nachhaltig. Lust auf eine spannende Karriere in einem global erfolgreichen Unternehmen? Sie sind ein erfahrener BIM-Modeller oder Bautechniker mit Leide…",
    "published": "2026-12-18T12:34:48+00:00",
    "lat": 47.59397,
    "lon": 14.12456,
-   "region": "EU"
+   "region": "EU",
+   "country": "AT"
   },
   {
    "id": "adzuna:6009503648",
@@ -454,7 +488,8 @@
    "published": "2026-12-18T10:22:08+00:00",
    "lat": 53.750099,
    "lon": -2.48471,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6009044176",
@@ -467,20 +502,22 @@
    "published": "2026-12-18T02:50:10+00:00",
    "lat": 47.374173,
    "lon": 8.523767,
-   "region": "EU"
+   "region": "EU",
+   "country": "CH"
   },
   {
    "id": "adzuna:6008944072",
    "source": "adzuna",
    "title": "BIM Technician",
    "company": "Jacobs",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008944072?se=9Gp8roD88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=14C1D7D1ACF86B251E60DA02CC0DA4EC7B7F8F61",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008944072?se=1Nx67oH88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=14C1D7D1ACF86B251E60DA02CC0DA4EC7B7F8F61",
    "location": "UK",
    "description": "BIM Technician We are seeking a skilled and motivated BIM Technician to join our Water Catchment Management and Maritime team. The successful candidate will be responsible for creating and maintaining accurate 3D models, drawings and structured data in compliance with project-specific BIM Execution Plans (BEP), client requirements and industry standards. This role is crucial in the production and coordination of 2D and 3D design information and ensuring compliance with information exchange and …",
    "published": "2026-12-18T00:48:59+00:00",
    "lat": 54.7023545,
    "lon": -3.2765753,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6008697437",
@@ -493,20 +530,22 @@
    "published": "2026-12-17T20:05:15+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008348916",
    "source": "adzuna",
    "title": "Personal arquitecto delineante BIM",
    "company": "domestiko.com",
-   "url": "https://www.adzuna.es/land/ad/6008348916?se=1kqyrID88RGI9p9-nyikfA&utm_medium=api&utm_source=f438f257&v=F4294D7C418EB52D3B35F4637EC167AB7FA57E0F",
+   "url": "https://www.adzuna.es/land/ad/6008348916?se=4BxU7IH88RGqv9SNP2lQWQ&utm_medium=api&utm_source=f438f257&v=F4294D7C418EB52D3B35F4637EC167AB7FA57E0F",
    "location": "Vinaròs, Castellón",
    "description": "Se busca incorporar personal de arquitectura delineante BIM con dominio de Allplan y Revit para trabajar en una empresa de la zona de Vinaròs. La contratación es directa por parte de la empresa y se ofrece la posibilidad de teletrabajo o modalidad híbrida según el perfil y las necesidades del puesto. El día a día incluye elaborar y actualizar planos técnicos y modelos BIM de elementos prefabricados de hormigón, así como desarrollar documentación gráfica de fabricación, despieces y detalles cons…",
    "published": "2026-12-17T14:26:23+00:00",
    "lat": 40.467986,
    "lon": 0.47473,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008253170",
@@ -519,7 +558,8 @@
    "published": "2026-12-17T13:54:34+00:00",
    "lat": 48.863839,
    "lon": 2.344631,
-   "region": "EU"
+   "region": "EU",
+   "country": "FR"
   },
   {
    "id": "adzuna:6008240439",
@@ -532,7 +572,8 @@
    "published": "2026-12-17T13:33:35+00:00",
    "lat": 43.465115,
    "lon": -3.808676,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008209614",
@@ -545,7 +586,8 @@
    "published": "2026-12-17T13:20:45+00:00",
    "lat": 41.6523,
    "lon": -4.7245,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008208151",
@@ -558,7 +600,8 @@
    "published": "2026-12-17T13:19:39+00:00",
    "lat": 43.465115,
    "lon": -3.808676,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008201387",
@@ -571,46 +614,50 @@
    "published": "2026-12-17T13:16:16+00:00",
    "lat": 39.4699,
    "lon": -0.3763,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6008168131",
    "source": "adzuna",
    "title": "Bim- Modelleur Bouwadvies - €4.500 - €6.000 Per Maand",
    "company": "Kracht Recruitment",
-   "url": "https://www.adzuna.nl/land/ad/6008168131?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=6C6EE732A65072E423B11B7E308A20CBAF450FE3",
+   "url": "https://www.adzuna.nl/land/ad/6008168131?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=6C6EE732A65072E423B11B7E308A20CBAF450FE3",
    "location": "Nederland",
    "description": "p Ben jij een ervaren BIM-modelleur met passie voor complexe projecten? Bouw mee aan de toekomst en solliciteer nu!br / Als BIM-modelleur ben jij verantwoordelijk voor het ontwikkelen en beheren van gedetailleerde 3D-modellen die de basis vormen voor succesvolle bouwprojecten. Je werkt nauw samen met architecten, constructeurs, installateurs en aannemers om ervoor te zorgen dat alle disciplines naadloos op elkaar aansluiten binnen het bouwinformatiemodel. Jouw expertise zorgt ervoor dat complex…",
    "published": "2026-12-17T12:18:16+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6008168039",
    "source": "adzuna",
    "title": "Bim Modelleur - €4.100 - €5.900 Per Maand",
    "company": "Kracht Recruitment",
-   "url": "https://www.adzuna.nl/land/ad/6008168039?se=Ctbcs4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=0ACFA856E566C117B559F7DF5B9644564416CB0B",
+   "url": "https://www.adzuna.nl/land/ad/6008168039?se=2iqE9YH88RGJObY_EBK8bA&utm_medium=api&utm_source=f438f257&v=0ACFA856E566C117B559F7DF5B9644564416CB0B",
    "location": "Nederland",
    "description": "p Ben je klaar om jouw betonconstructie-expertise in te zetten bij top infraprojecten? Solliciteer nu als Constructeur Beton!br / Als Constructeur Beton bij dit vooruitstrevende ingenieursbureau speel je een cruciale rol in het ontwerp en de berekening van betonconstructies voor diverse complexe infrastructurele projecten. Je vertaalt functionele eisen naar constructieve ontwerpen en zorgt ervoor dat deze voldoen aan alle technische normen en veiligheidseisen. Met jouw 3-5 jaar ervaring ben je …",
    "published": "2026-12-17T12:17:59+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6008101273",
    "source": "adzuna",
    "title": "Elektrotechnisch Modelleur",
    "company": "Synsel Techniek",
-   "url": "https://www.adzuna.nl/land/ad/6008101273?se=8qyztID88RGyXvd8pZbabg&utm_medium=api&utm_source=f438f257&v=C59D69B6CE1AA7D03A56676B53917D28F9F37824",
+   "url": "https://www.adzuna.nl/land/ad/6008101273?se=XpnR9oH88RGyXvd8pZbabg&utm_medium=api&utm_source=f438f257&v=C59D69B6CE1AA7D03A56676B53917D28F9F37824",
    "location": "Nederland",
    "description": "h2bBedrijfsomschrijving: /b /h2pLocatie: Zwolle.brDeze organisatie is een totaalinstallateur met landelijke dekking en werkt aan innovatieve en duurzame installaties. Het bedrijf bedient zowel zakelijke als particuliere opdrachtgevers, waarbij kwaliteit en samenwerking centraal staan. Vanuit Zwolle worden onder meer middelgrote projecten binnen de woningbouw uitgewerkt, waaronder appartementencomplexen en woningbouwprojecten. De werkzaamheden omvatten elektrotechnische installaties, die in ontw…",
    "published": "2026-12-17T11:32:10+00:00",
    "lat": 52.2434979,
    "lon": 5.6343227,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "adzuna:6008131138",
@@ -623,7 +670,8 @@
    "published": "2026-12-17T10:50:17+00:00",
    "lat": 52.3057655,
    "lon": -1.9417444,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6008072924",
@@ -636,7 +684,8 @@
    "published": "2026-12-17T10:22:04+00:00",
    "lat": 54.7023545,
    "lon": -3.2765753,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6007900427",
@@ -649,20 +698,22 @@
    "published": "2026-12-17T08:16:04+00:00",
    "lat": 52.21519,
    "lon": 21.2453,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:6007103662",
    "source": "adzuna",
    "title": "BIM Engineer - Elektrotechnik (m/w/d)",
    "company": "IVM Technical Consultants",
-   "url": "https://www.adzuna.at/land/ad/6007103662?se=FKeMtYD88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=D064495F3C08EE7C0B633CDD47C1B8CB98570760",
+   "url": "https://www.adzuna.at/land/ad/6007103662?se=UGva94H88RGqv9SNP2lQWQ&utm_medium=api&utm_source=f438f257&v=D064495F3C08EE7C0B633CDD47C1B8CB98570760",
    "location": "Wien, Österreich",
    "description": "IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unternehmen Österreichs! Job-Nr.: 107509 Einsatzort: Wien Fachbereich: Elektronik & Elektrotechnik Art der Anstellung: Vollzeit Gehalt (Brutto/Monat): ab € 4.100,- Technische Projektabwicklung: Du unter…",
    "published": "2026-12-16T20:34:18+00:00",
    "lat": 48.208144,
    "lon": 16.354031,
-   "region": "EU"
+   "region": "EU",
+   "country": "AT"
   },
   {
    "id": "adzuna:6006932078",
@@ -675,7 +726,8 @@
    "published": "2026-12-16T17:50:52+00:00",
    "lat": 52.334074,
    "lon": 4.914105,
-   "region": "EU"
+   "region": "EU",
+   "country": "NL"
   },
   {
    "id": "himalayas:https://himalayas.app/companies/bsi/jobs/built-environment-digital-construction-bim",
@@ -688,7 +740,8 @@
    "published": "2026-12-16T15:27:43+00:00",
    "lat": 54.7023545,
    "lon": -3.2765753,
-   "region": "EU"
+   "region": "EU",
+   "country": "GB"
   },
   {
    "id": "adzuna:6006321340",
@@ -701,7 +754,8 @@
    "published": "2026-12-16T13:29:25+00:00",
    "lat": 43.465115,
    "lon": -3.808676,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6006297915",
@@ -714,7 +768,8 @@
    "published": "2026-12-16T13:19:08+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6006289775",
@@ -727,7 +782,8 @@
    "published": "2026-12-16T13:14:45+00:00",
    "lat": 40.4167,
    "lon": 3.70325,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6006285129",
@@ -740,7 +796,8 @@
    "published": "2026-12-16T13:11:27+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6005304202",
@@ -753,7 +810,8 @@
    "published": "2026-12-15T18:29:16+00:00",
    "lat": 40.429254,
    "lon": -3.724726,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6005304208",
@@ -766,7 +824,8 @@
    "published": "2026-12-15T18:29:16+00:00",
    "lat": 40.429254,
    "lon": -3.724726,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6005092992",
@@ -779,7 +838,8 @@
    "published": "2026-12-15T14:23:20+00:00",
    "lat": 46.603354,
    "lon": 1.8883335,
-   "region": "EU"
+   "region": "EU",
+   "country": "FR"
   },
   {
    "id": "adzuna:6004926525",
@@ -792,7 +852,8 @@
    "published": "2026-12-15T11:58:14+00:00",
    "lat": 48.09936,
    "lon": -0.7886,
-   "region": "EU"
+   "region": "EU",
+   "country": "FR"
   },
   {
    "id": "adzuna:6003775484",
@@ -805,7 +866,8 @@
    "published": "2026-12-14T14:21:31+00:00",
    "lat": 48.863839,
    "lon": 2.344631,
-   "region": "EU"
+   "region": "EU",
+   "country": "FR"
   },
   {
    "id": "adzuna:6003183782",
@@ -818,7 +880,8 @@
    "published": "2026-12-14T05:28:03+00:00",
    "lat": 36.7212,
    "lon": -4.4217,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6003181832",
@@ -831,7 +894,8 @@
    "published": "2026-12-14T05:26:26+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6003166203",
@@ -844,72 +908,78 @@
    "published": "2026-12-14T05:17:52+00:00",
    "lat": 39.3260685,
    "lon": -4.8379791,
-   "region": "EU"
+   "region": "EU",
+   "country": "ES"
   },
   {
    "id": "adzuna:6002374849",
    "source": "adzuna",
    "title": "Projektant instalacji sanitarnych i HVAC w REVIT (Obiekty logistyczne i przemysłowe)",
    "company": "Inter-Optima Sp. z o.o.",
-   "url": "https://www.adzuna.pl/land/ad/6002374849?se=BL8au4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=BD4EA10A84D3E33706EAA6ECFC0FB6FF79D9882A",
+   "url": "https://www.adzuna.pl/land/ad/6002374849?se=6Eea_4H88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=BD4EA10A84D3E33706EAA6ECFC0FB6FF79D9882A",
    "location": "Luboń, wielkopolskie",
    "description": "Projektant instalacji sanitarnych i HVAC w REVIT (Obiekty logistyczne i przemysłowe) Miejsce pracy: Luboń Twój zakres obowiązków przygotowanie dokumentacji projektowej na każdym etapie projektu (koncepcje, projekt budowlany, projekt wykonawczy) polegające na wykonywaniu rysunków technicznych, opisów oraz niezbędnych obliczeń koordynacja międzybranżowa optymalizacja rozwiązań projektowych udział w naradach projektowych z zespołami projektowymi Klientów Spółki uzgodnienia z Kierownikami Projektów…",
    "published": "2026-12-13T11:33:58+00:00",
    "lat": 52.36358,
    "lon": 16.86658,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:6000270011",
    "source": "adzuna",
    "title": "Projektant / Projektantka - Inżynier Sanitarny / Inżynierka Sanitarna (BIM/CAD)",
    "company": "SAN-KLIM sp. z o.o.",
-   "url": "https://www.adzuna.pl/land/ad/6000270011?se=BL8au4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=9F5EC1A69996E2C13FE006BD49879692445DE77F",
+   "url": "https://www.adzuna.pl/land/ad/6000270011?se=6Eea_4H88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=9F5EC1A69996E2C13FE006BD49879692445DE77F",
    "location": "Nowy Sącz, małopolskie",
    "description": "Projektant / Projektantka - Inżynier Sanitarny / Inżynierka Sanitarna (BIM/CAD) Miejsce pracy: Nowy Sącz Twój zakres obowiązków Na start pracujesz w jednej branży (np. wentylacja albo c.o.) razem z doświadczonym projektantem. Projektujesz instalacje wewnętrzne sanitarne i przeciwpożarowe: wentylację i klimatyzację, c.o. i ciepło technologiczne, wod-kan, gaz, kotłownie, węzły cieplne, tryskacze itp. Projektujesz sieci zewnętrzne i przyłącza: przyłącza do budynków, sieci międzyobiektowe wod-kan i…",
    "published": "2026-12-11T23:29:27+00:00",
    "lat": 49.61745,
    "lon": 20.71533,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:5998527664",
    "source": "adzuna",
    "title": "Junior BIM Inżynier K/M",
    "company": "Xella Polska Sp. z o.o.",
-   "url": "https://www.adzuna.pl/land/ad/5998527664?se=BL8au4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=57B0E9EF32152312D87E30D78A2FA11CC6AEF387",
+   "url": "https://www.adzuna.pl/land/ad/5998527664?se=6Eea_4H88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=57B0E9EF32152312D87E30D78A2FA11CC6AEF387",
    "location": "Warszawa, mazowieckie",
    "description": "Junior BIM Inżynier K/M Miejsce pracy: Warszawa Twój zakres obowiązków Opracowywanie szczegółowej dokumentacji wykonawczej, w tym rysunków ścian, planów montażowych oraz dokumentacji wspierającej realizację inwestycji zgodnie z przyjętymi standardami technicznymi. Samodzielne prowadzenie i rozwijanie projektów w środowisku BIM, obejmujące modelowanie, koordynację danych projektowych oraz przygotowanie dokumentacji na różnych etapach procesu inwestycyjnego. Aktywny udział w komunikacji projektow…",
    "published": "2026-12-10T23:31:16+00:00",
    "lat": 52.21519,
    "lon": 21.2453,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:5995857154",
    "source": "adzuna",
    "title": "BIM Koordynator MEP (k/m/n)",
    "company": "Jobst Willers Engineering Sp. z o.o",
-   "url": "https://www.adzuna.pl/land/ad/5995857154?se=BL8au4D88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=C858A4E5FC0E03942C21F04F8D5A96D316295088",
+   "url": "https://www.adzuna.pl/land/ad/5995857154?se=6Eea_4H88RGva6j9FKWnSw&utm_medium=api&utm_source=f438f257&v=C858A4E5FC0E03942C21F04F8D5A96D316295088",
    "location": "Wrocław, dolnośląskie",
    "description": "BIM Koordynator MEP (k/m/n) Miejsce pracy: Wrocław Twój zakres obowiązków Weryfikacja i współtworzenie BIM Execution Plan, implementacja BEP do projektu Prowadzenie międzybranżowych spotkań koordynacyjnych (ICE Sessions) i tworzenie harmonogramu działań Weryfikacja modeli MEP na adekwatnym poziomie szczegółowości geometrycznej i informacyjnej Tworzenie koncepcji koordynacyjnej wraz z propozycjami rozwiązań Efektywne prowadzenie koordynacji międzybranżowej w Solibri /Revizto / BIMcollab / Navisw…",
    "published": "2026-12-09T11:46:33+00:00",
    "lat": 51.10789,
    "lon": 17.03854,
-   "region": "EU"
+   "region": "EU",
+   "country": "PL"
   },
   {
    "id": "adzuna:5981703690",
    "source": "adzuna",
    "title": "BIM Consultant 5D (Teamsystem CPM)",
    "company": "Capgemini",
-   "url": "https://www.adzuna.it/land/ad/5981703690?se=AGUzq4D88RGDYYfaVJH30w&utm_medium=api&utm_source=f438f257&v=B9D7CCE9230EA9BDDC972C0E895E3E709C2E0498",
+   "url": "https://www.adzuna.it/land/ad/5981703690?se=yvAG6oH88RGfLuwQO5t2CQ&utm_medium=api&utm_source=f438f257&v=B9D7CCE9230EA9BDDC972C0E895E3E709C2E0498",
    "location": "Milano, Provincia di Milano",
    "description": "IL TUO RUOLO In qualità di BIM Consultant 5D , per progetti afferenti a vari settori di mercato all'interno della Capability Manufacturing & Industrial Operations , ti occuperai delle seguenti attività: Analisi dei processi As-Is e definizione dei flussi To-Be; Raccolta requisiti BIM e definizione di flussi BIM integrati; Definizione di procedure di Analisi Prezzi/costi, Preventivazione e Programmazione Lavori integrate alla metodologia BIM; Coordinamento e revisione documentazione BIM (Capitol…",
    "published": "2026-11-28T12:50:17+00:00",
    "lat": 45.471322,
    "lon": 9.187087,
-   "region": "IT"
+   "region": "IT",
+   "country": "IT"
   }
  ]
 }
