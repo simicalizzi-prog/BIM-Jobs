@@ -66,7 +66,7 @@ def region(loc, country=None):
     return "WORLD"
 
 def is_bim(title, desc):
-    return bool(BIM.search(title) or ROLES.search(title) or re.search(r"\brevit\b|\bbim\b", desc, re.I))
+    return bool(BIM.search(title) or ROLES.search(title) or re.search(r"modell?eur|modelador|modellatore", title, re.I))   # ruolo BIM nel titolo
 
 def job(source, jid, title, company, url, loc, desc, pub, lat=None, lon=None, country=None):
     return {"id": f"{source}:{jid}", "source": source, "title": clean(title, 200), "company": clean(company, 120),
