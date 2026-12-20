@@ -34,6 +34,7 @@ main{flex:1;display:flex;min-height:0}
 #listPane{flex:0 0 46%;overflow-y:auto;padding:0 14px 20px;border-right:1px solid #222}
 #mapPane{flex:1;display:flex;flex-direction:column}
 #map{flex:1;background:#000}
+.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
 #mapNote{margin:6px 14px}
 footer{padding:6px 14px;border-top:1px solid #222;color:#888;font-size:12px}
 
