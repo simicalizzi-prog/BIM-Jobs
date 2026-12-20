@@ -68,10 +68,25 @@ def region(loc, country=None):
 def is_bim(title, desc):
     return bool(BIM.search(title) or ROLES.search(title) or re.search(r"modell?eur|modelador|modellatore", title, re.I))   # ruolo BIM nel titolo
 
+COUNTRIES = [("IT", r"ital|milan|roma\b|rome\b|torino|turin|bologna|napoli|firenze|brescia|verona|padova|genova"),
+             ("NL", r"netherlands|nederland|holland|amsterdam|rotterdam"), ("DE", r"germany|deutschland|berlin|m[uü]nchen|hamburg"),
+             ("GB", r"united kingdom|\buk\b|england|scotland|wales|london"), ("ES", r"spain|espa[nñ]a|madrid|barcelona"),
+             ("FR", r"france|paris|lyon"), ("PL", r"poland|polska|warszawa|krak[oó]w"), ("PT", r"portugal|lisbo"),
+             ("IE", r"ireland|dublin"), ("BE", r"belgi|bruxelles|brussel"), ("AT", r"austria|[öo]sterreich|wien|vienna"),
+             ("CH", r"switzerland|schweiz|suisse|z[uü]rich"), ("SE", r"sweden|sverige|stockholm"), ("DK", r"denmark|danmark"),
+             ("NO", r"norway|norge"), ("FI", r"finland|suomi"), ("CZ", r"czech|praha|prague"), ("RO", r"romania"), ("GR", r"greece")]
+
+def country_of(loc):
+    for code, rx in COUNTRIES:
+        if re.search(rx, loc or "", re.I):
+            return code
+    return None
+
 def job(source, jid, title, company, url, loc, desc, pub, lat=None, lon=None, country=None):
     return {"id": f"{source}:{jid}", "source": source, "title": clean(title, 200), "company": clean(company, 120),
             "url": url, "location": clean(loc, 120) or "Remoto", "description": clean(desc),
-            "published": iso(pub), "lat": lat, "lon": lon, "region": region(loc, country)}
+            "published": iso(pub), "lat": lat, "lon": lon, "region": region(loc, country),
+            "country": country or country_of(loc)}
 
 # ---------- fonti ----------
 def src_himalayas():
