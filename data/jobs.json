@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-20T14:04:41.905079+00:00",
+ "updated": "2026-12-20T14:16:11.342215+00:00",
  "jobs": [
+  {
+   "id": "adzuna:6012070025",
+   "source": "adzuna",
+   "title": "Security Design Consultant",
+   "company": "iO Associates",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012070025?se=FogI2n_88RGI9p9-nyikfA&utm_medium=api&utm_source=f438f257&v=CA523CBBEEFBAD5FE5FAA87905376956AEB73B12",
+   "location": "UK",
+   "description": "Security Design Consultant (Revit) Remote first | £55,000 to £65,000 plus benefits | Permanent Do you design electronic security systems and know your way around Revit? This role lets you take projects from first concept to full technical design, while working mostly from home. I'm working with a well established, independent security and risk consultancy that's adding a Design Consultant to its team",
+   "published": "2026-12-20T07:36:13+00:00",
+   "lat": 54.7023545,
+   "lon": -3.2765753,
+   "region": "EU"
+  },
   {
    "id": "himalayas:https://himalayas.app/companies/bsi/jobs/built-environment-digital-construction-bim",
    "source": "himalayas",
