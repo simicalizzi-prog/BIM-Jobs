@@ -121,29 +121,29 @@ def src_weworkremotely():
                        it.findtext("link"), it.findtext("region"), it.findtext("description"), it.findtext("pubDate")))
     return out
 
-ADZ_COUNTRIES = ["it", "es", "gb", "de", "fr", "nl", "at", "be", "ch", "pl"]
-REMOTE_TXT = re.compile(r"full[ -]?remote|100% remot|fully remote|da remoto|smart ?working (totale|al 100)|telelavoro|teletrabajo|remoto al 100|remote[- ]first|work from home", re.I)
+# Adzuna non ha un filtro "remoto": la ricerca full-text (annuncio completo) richiede BIM/Revit + un termine remoto nella lingua del Paese
+ADZ_REMOTE = {"it": "remoto smartworking telelavoro remote", "es": "remoto teletrabajo remote", "gb": "remote homeworking",
+              "de": "remote homeoffice", "fr": "teletravail remote", "nl": "remote thuiswerken", "at": "remote homeoffice",
+              "be": "remote teletravail", "ch": "remote homeoffice", "pl": "zdalna remote"}
 
 def src_adzuna():
     aid, key = os.getenv("ADZUNA_APP_ID"), os.getenv("ADZUNA_APP_KEY")
     if not (aid and key):
         return None
     out = []
-    for c in ADZ_COUNTRIES:
-        try:
-            res = get(f"https://api.adzuna.com/v1/api/jobs/{c}/search/1",
-                      params={"app_id": aid, "app_key": key, "results_per_page": 50, "what_or": "bim revit",
-                              "max_days_old": 30, "sort_by": "date", "content-type": "application/json"}).json().get("results", [])
-        except Exception as e:
-            print(f"  adzuna {c}: {e}", file=sys.stderr); continue
-        for j in res:
-            text = f"{j.get('title','')} {j.get('description','')}"
-            if not REMOTE_TXT.search(text):            # Adzuna non ha filtro remoto: richiesto nel testo
-                continue
-            out.append(job("adzuna", j.get("id"), j.get("title"), (j.get("company") or {}).get("display_name"),
-                           j.get("redirect_url"), (j.get("location") or {}).get("display_name"), j.get("description"),
-                           j.get("created"), j.get("latitude"), j.get("longitude"), c.upper()))
-        time.sleep(1)
+    for c, rem in ADZ_REMOTE.items():
+        for kw in ("bim", "revit"):
+            try:
+                res = get(f"https://api.adzuna.com/v1/api/jobs/{c}/search/1",
+                          params={"app_id": aid, "app_key": key, "results_per_page": 50, "what": kw, "what_or": rem,
+                                  "max_days_old": 30, "sort_by": "date", "content-type": "application/json"}).json().get("results", [])
+            except Exception as e:
+                print(f"  adzuna {c}/{kw}: {e}", file=sys.stderr); continue
+            for j in res:
+                out.append(job("adzuna", j.get("id"), j.get("title"), (j.get("company") or {}).get("display_name"),
+                               j.get("redirect_url"), (j.get("location") or {}).get("display_name"), j.get("description"),
+                               j.get("created"), j.get("latitude"), j.get("longitude"), c.upper()))
+            time.sleep(1)
     return out
 
 FETCHERS = {"himalayas": src_himalayas, "jobicy": src_jobicy, "remotive": src_remotive, "remoteok": src_remoteok,
@@ -219,7 +219,7 @@ def main():
             print(f"{s['id']}: errore {e}", file=sys.stderr); got = None
         if got is None:                                   # fonte saltata: mantiene le offerte precedenti
             jobs += [j for j in old.get("jobs", []) if j["source"] == s["id"] and not old.get("demo")]; continue
-        ok = [j for j in got if j["url"] and is_bim(j["title"], j["description"]) and eligible(j["location"])]
+        ok = [j for j in got if j["url"] and is_bim(j["title"], j["description"]) and (j["region"] != "WORLD" or eligible(j["location"]))]
         print(f"{s['id']}: {len(got)} lette, {len(ok)} BIM remote idonee")
         jobs += ok
     for j in jobs:                                        # deduplica per titolo+azienda
