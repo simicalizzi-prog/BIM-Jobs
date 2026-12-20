@@ -59,6 +59,8 @@ footer{padding:6px 14px;border-top:1px solid #222;color:#888;font-size:12px}
 /* map marker */
 .mk{border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:11px;color:#000;border:2px solid #000;font-family:Arial,Helvetica,sans-serif}
 .mk.sel{border-color:#fff;box-shadow:0 0 0 2px #fff}
+.mk.grp{flex-direction:column;line-height:1.1;font-size:14px;cursor:pointer}
+.mk.grp small{font-size:10px;font-weight:normal}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#111;color:#fff}
 .leaflet-popup-content{font-family:Arial,Helvetica,sans-serif}
 .leaflet-container a.leaflet-popup-close-button{color:#fff}

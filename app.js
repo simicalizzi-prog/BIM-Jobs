@@ -151,39 +151,65 @@ function renderList() {
   $("#list").innerHTML = list.map(card).join("") || `<p class="empty">Nessuna offerta con questi filtri.</p>`;
   renderMap(list);
 }
+const RN = (() => { try { return new Intl.DisplayNames(["it"], { type: "region" }); } catch { return null; } })();
+const cName = c => !c || c === "?" ? "Altro" : (RN ? RN.of(c) : c);
+const GROUP_ZOOM = 5;                                   // sotto questo zoom: una bolla per nazione
+let LAST = [], mapMode = null;
 function renderMap(list) {
   if (!map) return;
-  layer.clearLayers(); markers = {};
-  const seen = {}; let noPos = 0;
-  list.forEach(j => {
-    if (j.lat == null || j.lon == null) { noPos++; return; }
-    const key = `${j.lat.toFixed(2)},${j.lon.toFixed(2)}`, n = (seen[key] = (seen[key] || 0) + 1) - 1;
-    const a = n * 2.399, r = n ? 0.06 * Math.sqrt(n) : 0;           // spirale per offerte sullo stesso punto
-    const ll = [j.lat + r * Math.sin(a), j.lon + r * Math.cos(a)];
-    const sz = 34;
-    const icon = L.divIcon({ className: "", iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2],
-      html: `<div class="mk${j.id === selId ? " sel" : ""}" style="width:${sz}px;height:${sz}px;background:${color(j.score)}">${j.score == null ? "–" : j.score + "%"}</div>` });
-    const m = L.marker(ll, { icon }).addTo(layer);
-    m.bindPopup(`<b>${esc(j.title)}</b><br>${esc(j.company || "")}<br>${j.score == null ? "" : j.score + "% · "}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(srcInfo(j.source).name)} ↗</a>`);
-    m.on("click", () => select(j.id, "map"));
-    markers[j.id] = m;
-  });
+  LAST = list; layer.clearLayers(); markers = {};
+  let noPos = 0;
+  const pts = list.filter(j => (j.lat == null || j.lon == null) ? (noPos++, false) : true);
+  mapMode = map.getZoom() < GROUP_ZOOM ? "country" : "job";
+  if (mapMode === "country") {
+    const g = {};
+    pts.forEach(j => (g[j.country || "?"] = g[j.country || "?"] || []).push(j));
+    Object.entries(g).forEach(([c, js]) => {
+      const lat = js.reduce((a, j) => a + j.lat, 0) / js.length, lon = js.reduce((a, j) => a + j.lon, 0) / js.length;
+      const best = js.some(j => j.score != null) ? Math.max(...js.map(j => j.score ?? 0)) : null;
+      const sz = Math.round(Math.min(70, 34 + 7 * Math.sqrt(js.length)));
+      const icon = L.divIcon({ className: "", iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2],
+        html: `<div class="mk grp" style="width:${sz}px;height:${sz}px;background:${color(best)}"><b>${js.length}</b><small>${esc(c === "?" ? "Altro" : c)}</small></div>` });
+      const m = L.marker([lat, lon], { icon }).addTo(layer);
+      m.bindTooltip(`${esc(cName(c))}: ${js.length} offert${js.length === 1 ? "a" : "e"}${best == null ? "" : " · miglior match " + best + "%"}`);
+      m.on("click", () => map.fitBounds(L.latLngBounds(js.map(j => [j.lat, j.lon])).pad(0.4), { maxZoom: 7 }));
+    });
+  } else {
+    const seen = {};
+    pts.forEach(j => {
+      const key = `${j.lat.toFixed(2)},${j.lon.toFixed(2)}`, n = (seen[key] = (seen[key] || 0) + 1) - 1;
+      const a = n * 2.399, r = n ? 0.06 * Math.sqrt(n) : 0;           // spirale per offerte sullo stesso punto
+      const ll = [j.lat + r * Math.sin(a), j.lon + r * Math.cos(a)];
+      const sz = 34;
+      const icon = L.divIcon({ className: "", iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2],
+        html: `<div class="mk${j.id === selId ? " sel" : ""}" style="width:${sz}px;height:${sz}px;background:${color(j.score)}">${j.score == null ? "–" : j.score + "%"}</div>` });
+      const m = L.marker(ll, { icon }).addTo(layer);
+      m.bindPopup(`<b>${esc(j.title)}</b><br>${esc(j.company || "")}<br>${j.score == null ? "" : j.score + "% · "}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(srcInfo(j.source).name)} ↗</a>`);
+      m.on("click", () => select(j.id, "map"));
+      markers[j.id] = m;
+    });
+  }
   $("#mapNote").textContent = noPos ? `${noPos} offerte senza località (es. "Worldwide") non sono in mappa.` : "";
 }
 function select(id, from) {
   selId = id;
   document.querySelectorAll(".card").forEach(c => c.classList.toggle("sel", c.dataset.id === id));
-  const m = markers[id];
-  if (m && from !== "map") { map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 5), { duration: .6 }); m.openPopup(); }
+  const j = JOBS.find(x => x.id === id);
+  if (from !== "map" && j && j.lat != null) {
+    const go = () => { const m = markers[id]; if (m) { map.panTo(m.getLatLng()); m.openPopup(); } };
+    if (map.getZoom() < GROUP_ZOOM + 1) { map.once("zoomend", () => setTimeout(go, 50)); map.setView([j.lat, j.lon], GROUP_ZOOM + 1); }
+    else go();
+  }
   if (from === "map") document.querySelector(`#list .card[data-id="${CSS.escape(id)}"]`)?.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 function initMap() {
-  map = L.map("map", { worldCopyJump: true }).setView([45.5, 9.2], 3);
+  map = L.map("map", { worldCopyJump: true }).setView([48, 10], 4);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {          // OSM gratuito, scurito via CSS
     maxZoom: 18,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
   layer = L.layerGroup().addTo(map);
+  map.on("zoomend", () => { if ((map.getZoom() < GROUP_ZOOM ? "country" : "job") !== mapMode) renderMap(LAST); });
 }
 function setTab(t) {
   document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
