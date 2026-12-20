@@ -1,1 +1,31 @@
-{"updated": null, "jobs": []}
+{
+ "updated": "2026-12-20T14:03:41.839176+00:00",
+ "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/utopia-co-living/jobs/mep-bim-modeler",
+   "source": "himalayas",
+   "title": "MEP BIM Modeler",
+   "company": "Utopia Co-Living",
+   "url": "https://himalayas.app/companies/utopia-co-living/jobs/mep-bim-modeler?utm_source=api",
+   "location": "South Africa",
+   "description": "About the company Utopia is an ultra-luxury hospitality and lifestyle brand creating a global ecosystem of properties and experiences. We develop private villa retreats in beautiful locations around the world, each with high-end service. Utopia also offers a wider ecosystem of leisure experiences and services available both to those staying on property and to external visitors. Utopia designs and builds its properties in-house. Our projects span the full journey: from concept and architecture to construction, interiors, landscape, guest experience, and long-term operation. For architects and designers, this means contributing on properties from the ground up, with the ability to influence how each place is planned, built, and experienced. For hospitality professionals, it means collaborating with a brand where service is personal, attentive, and built around each guest’s stay. We’re a young, ambitious team with high standards and a hands-on approach. We value strong ideas, practical thinking, attention to detail, and people who are ready to take ownership of their part of each project. If you’re interested in architecture, design, hospitality, or guest experience, we invite you to explore opportunities with Utopia. About the Role We're looking for a skilled MEP BIM Modeler to join our in-house design team, delivering engineering solutions across luxury villas and boutique hotels. You'll integrate MEP systems seamlessly across all stages of design development — from schematic ",
+   "published": "2026-12-20T07:47:38+00:00",
+   "lat": -28.8166236,
+   "lon": 24.991639,
+   "region": "WORLD"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/bsi/jobs/built-environment-digital-construction-bim",
+   "source": "himalayas",
+   "title": "Built Environment / Digital Construction(BIM)",
+   "company": "BSI",
+   "url": "https://himalayas.app/companies/bsi/jobs/built-environment-digital-construction-bim?utm_source=api",
+   "location": "United Kingdom",
+   "description": "We exist to create positive change for people and the planet. Join us and make a difference too! We exist to create positive change for people and the planet. Join us and make a difference too! Job Title: Product Certification Auditor (Client Manager) Reports to: Operations Manager in UK Location: UK&I , Europe (home based) Purpose of the position: As the face of BSI , the role of the Auditor (Client Manager) is to work closely with BSI clients to help them improve their performance by assessing their systems and processes against BSI standards. At the end of each assessment the Client Manager compiles a business report and presents this to the client. Context / Dimensions: The scope of the position will typically cover clients within the region of the role holder however some wider UK delivery may be required. The role is home-based. Are you ready to be part of a world-renowned organization with nearly 120 years of innovation, growth, and industry leadership? Do you have a passion enabling organisations to continue maintaining high standards of compliance? At BSI , we are looking for a Built Environment Auditor to play a key role in maintaining product excellence. In this role, you’ll conduct product certification assessments across varied environments, ensuring compliance with BSI ’s rigorous certification schemes and Kitemark standards. We are seeking professionals to deliver Building Information Modelling (BIM) related product assessment in accordance with ISO 19650 frame",
+   "published": "2026-12-16T15:27:43+00:00",
+   "lat": 54.7023545,
+   "lon": -3.2765753,
+   "region": "EU"
+  }
+ ]
+}
