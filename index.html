@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<title>BIM Remote Jobs</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login" class="screen">
+  <div class="login-box">
+    <h1>BIM Remote Jobs</h1>
+    <p>Offerte 100% remote per BIM modeller · Italia ed estero</p>
+    <div id="gbtn"></div>
+    <p id="loginErr" class="err"></p>
+  </div>
+</section>
+
+<!-- APP -->
+<section id="app" class="screen hidden">
+  <header>
+    <h1>BIM Remote Jobs</h1>
+    <div class="hdr-actions">
+      <button id="btnCv" title="Carica CV">CV</button>
+      <button id="btnPush" title="Notifiche push">Notifiche</button>
+      <button id="btnLinks" title="Ricerca su altri siti">Altri siti</button>
+      <span id="user"></span>
+    </div>
+  </header>
+
+  <div id="banner" class="banner hidden"></div>
+
+  <div class="filters">
+    <input id="q" type="search" placeholder="Cerca titolo, azienda, software…">
+    <select id="fRegion">
+      <option value="">Tutte le aree</option>
+      <option value="IT">Italia</option>
+      <option value="EU">Europa</option>
+      <option value="WORLD">Mondo</option>
+    </select>
+    <select id="fSource"><option value="">Tutte le fonti</option></select>
+    <label class="minlbl">Match ≥ <span id="minVal">0</span>%
+      <input id="fMin" type="range" min="0" max="100" step="5" value="0">
+    </label>
+  </div>
+
+  <nav class="tabs">
+    <button data-tab="list" class="on">Elenco</button>
+    <button data-tab="map">Mappa</button>
+  </nav>
+
+  <main>
+    <div id="listPane" class="pane on">
+      <section id="recoBox">
+        <h2>Raccomandati per te</h2>
+        <div id="reco"></div>
+      </section>
+      <h2 id="allTitle">Tutte le offerte</h2>
+      <div id="list"></div>
+    </div>
+    <div id="mapPane" class="pane">
+      <div id="map"></div>
+      <p id="mapNote" class="note"></p>
+    </div>
+  </main>
+  <footer id="foot"></footer>
+</section>
+
+<!-- DIALOG CV -->
+<dialog id="dlgCv">
+  <h2>Curriculum</h2>
+  <p class="note">Il CV resta solo su questo dispositivo (memoria del browser). Formati: PDF, DOCX, TXT.</p>
+  <input id="cvFile" type="file" accept=".pdf,.docx,.txt">
+  <div id="cvInfo"></div>
+  <h3>Competenze rilevate</h3>
+  <div id="cvSkills" class="chips"></div>
+  <h3>Chiave per le notifiche</h3>
+  <p class="note">Da copiare nel secret GitHub <b>CV_KEYWORDS</b> (vedi README).</p>
+  <textarea id="cvKeys" readonly rows="2"></textarea>
+  <div class="dlg-actions">
+    <button id="cvCopy">Copia chiave</button>
+    <button id="cvDel">Elimina CV</button>
+    <button data-close>Chiudi</button>
+  </div>
+</dialog>
+
+<!-- DIALOG PUSH -->
+<dialog id="dlgPush">
+  <h2>Notifiche push</h2>
+  <p class="note" id="pushState"></p>
+  <button id="pushOn">Attiva notifiche</button>
+  <h3>Iscrizione</h3>
+  <p class="note">Da copiare nel secret GitHub <b>PUSH_SUBSCRIPTION</b>.</p>
+  <textarea id="pushSub" readonly rows="5"></textarea>
+  <div class="dlg-actions">
+    <button id="pushCopy">Copia iscrizione</button>
+    <button data-close>Chiudi</button>
+  </div>
+</dialog>
+
+<!-- DIALOG LINK -->
+<dialog id="dlgLinks">
+  <h2>Ricerca su altri siti</h2>
+  <p class="note">Siti senza API pubblica: si aprono con la ricerca "BIM modeler, remoto" già impostata.</p>
+  <div id="links"></div>
+  <div class="dlg-actions"><button data-close>Chiudi</button></div>
+</dialog>
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

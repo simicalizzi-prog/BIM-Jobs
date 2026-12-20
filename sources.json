@@ -1,0 +1,21 @@
+{
+  "_nota": "Fonti ammesse. trustpilot = TrustScore letto su trustpilot.com il 20/12/2026 (null = profilo non trovato, da verificare). Il job scarta le fonti con trustpilot < minTrustpilot; quelle null passano solo se includeUnverified = true.",
+  "minTrustpilot": 3.5,
+  "includeUnverified": true,
+  "sources": [
+    {"id": "adzuna",     "name": "Adzuna",          "site": "https://www.adzuna.it",       "trustpilot": 3.9,  "tpUrl": "https://www.trustpilot.com/review/adzuna.com",          "enabled": true, "needsKey": true},
+    {"id": "weworkremotely", "name": "We Work Remotely", "site": "https://weworkremotely.com", "trustpilot": 3.5, "tpUrl": "https://www.trustpilot.com/review/weworkremotely.com", "enabled": true},
+    {"id": "himalayas",  "name": "Himalayas",       "site": "https://himalayas.app",       "trustpilot": null, "tpUrl": "https://www.trustpilot.com/review/himalayas.app",       "enabled": true},
+    {"id": "jobicy",     "name": "Jobicy",          "site": "https://jobicy.com",          "trustpilot": null, "tpUrl": "https://www.trustpilot.com/review/jobicy.com",          "enabled": true},
+    {"id": "remotive",   "name": "Remotive",        "site": "https://remotive.com",        "trustpilot": null, "tpUrl": "https://www.trustpilot.com/review/remotive.com",        "enabled": true},
+    {"id": "remoteok",   "name": "Remote OK",       "site": "https://remoteok.com",        "trustpilot": null, "tpUrl": "https://www.trustpilot.com/review/remoteok.com",        "enabled": true},
+    {"id": "arbeitnow",  "name": "Arbeitnow",       "site": "https://www.arbeitnow.com",   "trustpilot": null, "tpUrl": "https://www.trustpilot.com/review/arbeitnow.com",       "enabled": true}
+  ],
+  "deepLinks": [
+    {"name": "LinkedIn · Italia",  "trustpilot": null, "url": "https://www.linkedin.com/jobs/search/?keywords=BIM%20modeler&location=Italia&f_WT=2&sortBy=DD"},
+    {"name": "LinkedIn · Europa",  "trustpilot": null, "url": "https://www.linkedin.com/jobs/search/?keywords=BIM%20modeler&location=European%20Union&f_WT=2&sortBy=DD"},
+    {"name": "LinkedIn · Mondo",   "trustpilot": null, "url": "https://www.linkedin.com/jobs/search/?keywords=BIM%20modeler&location=Worldwide&f_WT=2&sortBy=DD"},
+    {"name": "Upwork",             "trustpilot": 3.7,  "url": "https://www.upwork.com/nx/search/jobs/?q=revit%20bim&sort=recency"},
+    {"name": "Indeed · da remoto", "trustpilot": null, "url": "https://it.indeed.com/jobs?q=BIM+modeler&l=Da+remoto&sort=date"}
+  ]
+}
